@@ -1,0 +1,6 @@
+- Designed and implemented a scalable Netflix clone using microservices architecture and Spring Boot
+- Exposed RESTful services for content management, authentication, and media delivery.
+- Secured application access using JWT and role-based authorization
+- Built an admin portal for managing posters, videos, and platform content.
+- Facilitated secure video browsing, search, and streaming for end users
+- Tech Stack: Java, Spring Boot, Spring Security, Microservices, Angular, MySQL.
